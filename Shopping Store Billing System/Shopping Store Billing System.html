@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Store Billing System</title>
+</head>
+<body>
+    
+    <h1>Shopping Store Billing System</h1>
+
+    <p>Click the button to generate your bill.</p>
+
+    <button onclick="billing()">Generate Bill</button>
+
+
+    <script>
+        let name = "";
+        let amount = 0;
+        let membership = false;
+        let discount = 0;
+        let finalAmount = 0;
+
+        let storeName = "ABC Shopping Store";  // String
+
+        let tax = null;                       // Null
+
+        let coupon;                           // Undefined
+
+        let customer = {                      // Object
+            city: "Delhi",
+            age: 25
+        };
+
+        let items = ["Shoes", "Watch", "Bag"]; // Array
+
+        function billing() {
+
+            name = prompt("Enter customer name");
+
+            amount = Number(prompt("Enter purchase amount"));
+
+            membership = confirm("Are you a premium member?");
+
+            let eligible = amount >= 2000;
+
+            let condition = membership && eligible;
+            discount = condition ? amount * 0.20 :
+                       eligible ? amount * 0.10 : 0;
+
+            finalAmount = amount;
+
+            finalAmount -= discount;
+
+            let status = membership ? "Premium Member" :
+                         "Regular Member";
+            alert(
+                "SHOPPING BILL\n\n" +
+                "Customer Name: " + name + "\n" +
+                "Purchase Amount: Rs. " + amount + "\n" +
+                "Membership: " + status + "\n" +
+                "Discount: Rs. " + discount + "\n" +
+                "Final Payable Amount: Rs. " + finalAmount
+            );
+
+        }
+
+    </script>
+</body>
+</html>

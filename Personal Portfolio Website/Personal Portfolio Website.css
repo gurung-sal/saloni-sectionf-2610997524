@@ -1,0 +1,137 @@
+
+body {
+    font-family: Arial;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+nav {
+    background-color: #222;
+    color: white;
+    padding: 15px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.links {
+    display: flex;
+    gap: 20px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+}
+nav a:hover {
+    color: orange;
+}
+.home {
+    background-color: lightblue;
+    text-align: center;
+    padding: 80px 20px;
+}
+.home h1 {
+    font-size: 35px;
+    color: darkblue;
+}
+.home h2 {
+    color: darkgreen;
+}
+button {
+    background-color: darkblue;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    cursor: pointer;
+}
+button:hover {
+    background-color: orange;
+}
+.about {
+    background-color: white;
+    margin: 20px;
+    padding: 30px;
+    text-align: center;
+}
+.about p {
+    line-height: 1.8;
+}
+.services {
+    text-align: center;
+    padding: 30px;
+}
+.service-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.service {
+    background-color: white;
+    border: 1px solid gray;
+    padding: 25px;
+    flex: 1;
+}
+.work {
+    text-align: center;
+    padding: 30px;
+}
+.work-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.project {
+    background-color: white;
+    border: 1px solid gray;
+    padding: 15px;
+    flex: 1;
+}
+.project img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+.project:hover {
+    background-color: lightblue;
+}
+.testimonials {
+    text-align: center;
+    padding: 30px;
+    background-color: lightyellow;
+}
+.client {
+    background-color: white;
+    margin: 15px;
+    padding: 20px;
+    border: 1px solid gray;
+}
+.contact {
+    text-align: center;
+    padding: 30px;
+    background-color: white;
+}
+form {
+    width: 60%;
+    margin: auto;
+}
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px;
+    border: 1px solid gray;
+}
+textarea {
+    height: 100px;
+}
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}

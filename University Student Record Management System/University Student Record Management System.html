@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Student Record Management System</title>
+</head>
+<body>
+        <h1>Student Record Management System</h1>
+
+    <script>
+
+        let students = [
+
+            {
+                id: 1,
+                name: "John",
+                marks: 85,
+                attendance: 90
+            },
+
+            {
+                id: 2,
+                name: "Sarah",
+                marks: 55,
+                attendance: 80
+            },
+
+            {
+                id: 3,
+                name: "David",
+                marks: 75,
+                attendance: 95
+            },
+
+            {
+                id: 4,
+                name: "Alex",
+                marks: 40,
+                attendance: 70
+            },
+
+            {
+                id: 5,
+                name: "Emma",
+                marks: 92,
+                attendance: 88
+            }
+
+        ];
+
+
+        let student = students.find(function(s) {
+            return s.id === 3;
+        });
+
+        console.log("Student with ID 3:");
+        console.log(student);
+
+        let names = students.map(function(s) {
+            return s.name;
+        });
+
+        console.log("Names of all students:");
+        console.log(names);
+
+        let passed = students.filter(function(s) {
+            return s.marks >= 60;
+        });
+
+        console.log("Students scoring 60 or more:");
+        console.log(passed);
+
+        console.log("Student Names and Marks:");
+
+        students.forEach(function(s) {
+
+            console.log(s.name + " - " + s.marks);
+
+        });
+
+        let total = students.reduce(function(sum, s) {
+
+            return sum + s.marks;
+
+        }, 0);
+
+        console.log("Total Marks:");
+        console.log(total);
+
+
+        let average = students.reduce(function(sum, s) {
+
+            return sum + s.marks;
+
+        }, 0) / students.length;
+
+        console.log("Average Marks:");
+        console.log(average);
+
+
+    </script>
+
+</body>
+</html>
